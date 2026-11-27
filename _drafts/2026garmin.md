@@ -39,6 +39,10 @@ I have to say my two complaints are that there's no strength training option
 
 # Morning Report
 No Morning Report
+
+For better or worst, my watch lacks the Morning Report function. 
+
+
 . I exercise recreationally so I don't want to 
 
 
@@ -64,6 +68,8 @@ Kind of ironic coming from an artist who loves super ornate designs to the point
 
 
 That flashlight feature is really tempting though. I don't have Spotify so that's a bummer. 
+
+Oldschool load the MP3 on your device. I still do that.
 
 
 Health is wealth! 

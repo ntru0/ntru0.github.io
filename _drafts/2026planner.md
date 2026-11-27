@@ -72,6 +72,15 @@ I chose Jibun over hobonichi again because I lie the vertical wweekly format opp
 
 The vertical layout also correspond via time so time blocking is nice.
 
+
+Last pros of the weekly is that having a seperate book detachable for ideas brainstorming is a godsent. 
+
+The down side so far is that a day is pretty condensed
+
+
+# 
+If anything, I might double up with a daily and weekly planner. But I'll try to make do with spare notebooks for my daily to do.
+
 # Anecdote Disco Elysium
 
 
