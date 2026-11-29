@@ -77,16 +77,17 @@ Last pros of the weekly is that having a seperate book detachable for ideas brai
 
 The down side so far is that a day is pretty condensed
 
+Hobonichi has a daily quote that I'd like though. 
 
 # 
 If anything, I might double up with a daily and weekly planner. But I'll try to make do with spare notebooks for my daily to do.
 
-# Anecdote Disco Elysium
+# Anecdote: Disco Elysium
 
 
 It's not a Nhi-styled of post if I didn't bring up any video games influence.
 
-Disco Elysium is an RPG
+Disco Elysium is an RPG.
 
 
 The reason I'm bringing this up is because of the characters. Our protag and his partner Kim. 
@@ -95,6 +96,7 @@ Kim and Harry
 
 I bring up their differences because I want to focus on 
 
+Harry likes strength training, Kim likes cardio. Harry use thought carbarinet (the in game mechanism) while Kim uses pen and paper to think. 
+
 maybe it's due to me being an artist but thinking with your pen is such a familiar notion to me. And I haven't really seen much people talking about that besides Disco Elysium. 
 
-Harry likes strength training, Kim likes cardio. Harry use thought carbarinet (the in game mechanism) while Kim uses pen and paper to think. 

@@ -37,3 +37,4 @@ Got compelled one weekend to transcribe Lost In Thoughts All Alone (Dark Song). 
 
 
 
+![](/./assets/bardicsprite2.gif)

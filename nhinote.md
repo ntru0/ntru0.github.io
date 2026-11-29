@@ -1,7 +1,11 @@
-run via ```bundle exec jekyll serve```
+run via ```
+bundle exec jekyll serve
+```
 
 
-draft viewing via ```bundle exec jekyll serve --drafts```
+draft viewing via ```
+bundle exec jekyll serve --drafts
+```
 
 
 visit usually at

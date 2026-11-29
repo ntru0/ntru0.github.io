@@ -67,8 +67,12 @@ there’s a certain charm to, why use a c hidef? it’s
 Kind of ironic coming from an artist who loves super ornate designs to the point of impraticality but functionality triumph design no?
 
 
+there's a person who. I aspire to be like her. 
+
+
 That flashlight feature is really tempting though. I don't have Spotify so that's a bummer. 
 
+I'm more than happy to upload.
 Oldschool load the MP3 on your device. I still do that.
 
 

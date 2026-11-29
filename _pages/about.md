@@ -4,6 +4,7 @@ title: About
 permalink: /about/
 author_profile: true
 ---
+![](/./assets/bardicsprite.gif)
 
 Hello, I'm **Nhi** and I have worked as a Technical Consultant for the past year, holding several certifications in ServiceNow and Snowflake. I also have experience with Angular and maintaining and testing legacy applications. Generally, I'm always open to learn about new technologies and software.
 
