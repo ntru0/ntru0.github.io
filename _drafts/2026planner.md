@@ -22,6 +22,10 @@ As the year comes to a close and I start break into the new planner for the upco
 ![My two planners side by side](/assets/images/planner2026.JPG)
 <i></i>
 
+## 2026 Retrospect with the KOKUYO Daily
+
+I was dedicated to it 
+
 ## Hobonichi or KOKUYO?
 
 
@@ -100,3 +104,4 @@ Harry likes strength training, Kim likes cardio. Harry use thought carbarinet (t
 
 maybe it's due to me being an artist but thinking with your pen is such a familiar notion to me. And I haven't really seen much people talking about that besides Disco Elysium. 
 
+But yeah, small caveat, play the game on steam if you are interested by the many accolides. 

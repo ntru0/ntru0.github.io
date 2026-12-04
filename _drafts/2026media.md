@@ -18,7 +18,7 @@ Secondary reason why my love for video game stuck as long as it did was, as intr
 
 
 I don't really play much first person shooters, as much as single player games. RPGs. 
-Even within those, I like more text-based games, espesially with a mystery flair. If not text based, I like turn based games. It's because I lack the computation to play any games 
+Even within those, I like more text-based games, espesially with a mystery flair. If not text based, I like turn based games. It's because I lack the computation to play any games beyound an average Nintendo hardware specs.
 
 
 I really enjoyed stories even as a kid so. I also really like being immersed in a different world. Sometimes the characters move me or maye the art and design looks so good, I want to etchem them myself. 
@@ -40,7 +40,7 @@ A popular consesus I've seen is DOS2 is the better game but BG3 is the better RP
 
 God, I want to play DnD in real life so bad. 
 
-But the things I experience shaped me 
+But the things I experience shaped me , above all, a love letter:
 
 Anyways, notable media that I enjoyed this year:
 
@@ -82,6 +82,8 @@ I'll wait until more updates and content, and RNG fixes to pick it up again.
 
 Anyways, a really fun game for the few weeks I've spent obsessing over it. 
 
+I played Harvest Moon and Rune Factory as a child and I must say, somehow the personality and quirks of any new
+
 ## Case of Golden Idol
 
 I'm surprised it took me until this year to play this. I've been a huge fan of the Professor Layton series and other point-and-click puzzle.
@@ -104,9 +106,9 @@ DLCs are for another time. I'll pester my sister into buying it for Christmas or
 
 ## Of The Devil
 
-I finished Episode 0 and Episode 1 earlier this year. Episode 3 is set on releasing this year but at the time I am writing this, I have not yet played it.
+I finished Episode 0 and Episode 1 earlier this year. Episode 3 is set on releasing the last month of this year but at the time I am writing this, I have not yet played it.
 
-My niche is mostly mystery visual advenrure game. It's fun to follow a plot where you don't have all the explanation. Having a question overarching keeps you focused on finding hy.This applies to real life with the idea of goal setting lol  
+My niche is mostly mystery visual advenrure game. It's fun to follow a plot where you don't have all the explanation and your brain is constantly trying to gobble new information while forming new insights. Having a question overarching keeps you focused on finding hy.This applies to real life with the idea of goal setting lol  
 keeps you on your toes. 
 
 Not to mention the immaculate vibes.
@@ -132,7 +134,7 @@ After finishing episode 2, with the ammount of heart put into it, I felt like it
 
 And as it's an Indie game, I'd like for more people to support it if possible. 
 
-For those who crave an Ace Attorney, Danganronpa
+For those who crave an Ace Attorney, Danganronpa, Your Turn to Die, type.
 
 
 ### Why Dunnit? On pulpy mystery...
@@ -161,19 +163,30 @@ A lover would enact their revenge agaisnt those who betrayed them in a fit of de
 
 And marinalized people will protect each in a system that tramples on them in the first place. 
 
+It just makes sense. Plot shouldn't be just, emotions are just as valid as anything, irrational as it is. 
 
 
 Personally, I love it when author interject their own experiences into their stories. I think it's the most important to put your essense in your work first and foremost. 
 
+It has gotten to a point where I believe the best part is understanding the motive of the perpatraitor. 
+
+
 Ryukishi07 and Umineko, my favorite work of all time, has that. I still think it
 Umineko is a work that will forever influence the way I view things. 
+
+And while I cannot apply any needles-thread locked room in real life, I try to find something the heart of people. A lonely person may seek out irrational behaviors and someone who looks downon you would not put hte effort into knowing htem, side form condescending tone.
+
+Empathy, always try to read someone. 
+
+I feel like the emotions that people feel that no one surro.
 
 
 all of it make emotional sense. 
 I feel like lots of work have villains who force you without earning the reader's sympathy.
 
 
-# Books
+# Literature
+
 
 # Mangas:
 
@@ -184,10 +197,11 @@ For new things.
 
 Nana, I feel like any young girls. It's so charming but also heart breaking. 
 
-Reread Skip and Loafer which healed me. Also revisited Gekkan Shoujo which is still insanely funny.
+Reread Skip and Loafer which healed me. Also revisited Gekkan Shoujo which is still insanely funny. 
 
+Exorcist Fall in Love, Tatsui Fujimoto level of symbolism. It's pacing is actually pretty good. Above all, I like a work if their ain vlaue is of empathy and love. 
 
-Exorcist Fall in Love, Tatsui Fujimoto level of symbolism and.
+I believe art is the ultimate empathy device, a film may resonate with you, a book might change you, 
 
 
 Love Bullet a bit late on t
@@ -205,16 +219,32 @@ I read like about a handful of books this year but I don't think any of them are
 I did finally finish the Hunger Game trilogy! Will forever be a classic. All its shameless ripoff can never do its impact. I have both preqreuqls but I won't
 
 
+### Doomscrolling.. how to take advanfw
 I started to load in
 Any book reader that allows you to vertical scroll. 
 Doom scroll, but make it for books. Heard doom scrolling is addiction so, let's take that habit.
 
+## Books
+
+I did not read
+Hunger Games trilogy, 
+
+Dabled a few nonfiction.
+
+I'm a sucker for good
+
+I started
+As of writing this post, I'm halfway through
 
 Devils and Dark Waters
 
 A foreboding makes it feel.
 Our detective of the book is shackled and heavily constrianed. Most of the investigation is spit between his loyal hired side assistancy who act as his eyes, nose, and ear, and other cast.
 Honestly, the way it's set up is enjoyable. The back drop is from 18th century Batavia 
+
+There's multiple players aboard, with their own secret and reason. 
+
+Lots of of mystey, why our detective is chained, what is the origins of 
 
 I heard that mystery and yeah, game pieces and game board fits. It's fun to read to see what happens next.
 
@@ -227,7 +257,9 @@ I read his first book, , like about 2 years ago and really enjoyed it though I w
 ## Eighty Six
 
 One of my favorite anime of all time. 
-One of the series I frequently revisit on account of how moody the anime is. 
+One of the series I frequently revisit on account of how moody the anime is. I feel like the emotions and problems the anime portrayed is both modern and contemporary. 
+
+Moody as a solemn museum. 
 
 
 Despite having the anime play countless time inthe back ground, I never checked out the source material until this year. 
@@ -258,7 +290,17 @@ I really admire her.
 
 
 
-Normally, I'm not too familiar with that genre
+Normally, I'm not too familiar with the mecha genre, and the handful I did watched I hand waved them off as props to make the action scene for 
+
+
+I'm a stickler for technology, is it not impressive that there's
+
+And the dicthomy between cheap pencil and funtain pen?
+
+And despite the 
+and the fact the 86s 
+
+
 
 
 You can feel 
@@ -318,6 +360,8 @@ Sometimes a shot with a polished
 Spoilers for Episode
 I think what espesially hit me the hardest is the opening section changing, moving from the living to the dead. 
 
+
+
 This addds to the disconnect.
 Also the spider mecha thing is cool. I wish I knew more about weapons but nope. I'm willing to see which nerd who's willing to geek out about it via essay o video though.
 
@@ -327,15 +371,29 @@ Oh and the soviet era inspired graphics as detail bonus
 
 Shin's voice actor rest in peace. 
 
+
+
+I like watching video essay as I draw. And sometimes, other people's perspective. 
+
 ### 
 
 Naturally, I care baout what other
 
 Full series spoilers ahead.
 
+The one thing modern is that so much symbolism is planned in everything, 
+
+THe first cover right:
+
+Shin is reaching as if, inable to 
+Lena reaches out to him
+Also, not
+
 Symbolism. Yin and Yang was originally a.
 In peace, know war, in war, know peace.
 Like you can 
+
+Right hand symbolizes war as it ismainly the dominant hand
 
 Also not to mention
 
@@ -346,9 +404,22 @@ I think this one
 But true,
 
 
+A future right, Despite the disparity, love exist. And fight for a better future. 
+
+
+# Impermiance
+
+
+Nothing last ever,
+rituals, stories are written to keep someone alive beyond their physical passing. Art is a way to keep history going. 
+
+
+This isn't a goodbye but see you again.
+
 
 # Lofty Goals
 I did not finish any games I told myself to play at the start of year LOL. Maybe next year, if I feel like it. 
+(DOS1, Ace Attorney Investigations 1 + 2, and AITSF2... sorry)
 
 I'm not keen to clearing the back log and since I'm playing in my spare time, I don't want to treat gaming as a job. 
 
@@ -361,12 +432,26 @@ More imortantly, m
 
 My main non-technical goal is to try to run longer and faster. 
 
+I'd like to run a half-marathon length next year. I achieved my goal this year of 10km! Newbie runner started. Random internet reader, please give me your strength!
 
-I picked up acoustic guitar last year and it's been a lot of fun learning as an amateur. I am not good at guitar but as how amateur regards someone 
+
+I picked up acoustic guitar last year and it's been a lot of fun learning as an amateur. 
+
+Originally I wanted to play piano and sing but I'm not good at piano. Guitar is a lot more fun and easy as an ex-violinist.
+
+Left handed, (sometimes run into smudging torubls)
+
+but also as someone who is deaf in their right ear,
+
+I am not good at guitar but as how amateur regards someone 
 
 I think it's fine to enjoy a hobby at a not professional level. It does more to my mental health than thinking I have to perform perfectly for all of my hobbies.
 
  I enjoy muscle memory and trying again the next day to see if I nailed my left or right hand. I have a lot to learn but it's something that's stress releiving since drawing has felt anhedonic. 
+
+ Drawing and coding feels like they are from the same battery resevoir so ideally.
+
+ I'm not sure how long this hobby will stay around because if I ever move out from my current place, people are sensitive to noise and music playing so I'd like to respect that. 
 .
 
 With running and guitar, 
@@ -378,13 +463,20 @@ Lastly, I'd like to keep my media opened in case I get inspired by something and
 
  Last year, I was quite interested in Shipwrecks and customs of the Seas so I had a handful of nautical stuff to enjoy. 
 
+ I have a character that I'm still simmering ideas in. It's fun to do what I did in middle school, making original characters and applying things you. 
+
 # End Note
 
 I don't hide the fact I am a patchwork of my interests. The things I like shaped me a lot. I meet people who likes the same thing and in turn, they shape me. I'd like to think I've shaped others as well.
 
-As an introvert, I'm not the best at socializing but that doesn't mean I don't feel intense emotions or desire to connect with people. In fact, I draw/sing/make music because I feel a lot of things I can't put into words.  
+As an introvert, I'm not the best at socializing but that doesn't mean I don't feel intense emotions or desire to connect with people. In fact, I draw/sing/make music/write because I feel a lot of things I can't put into words.  
 
-Also why I started this blog is to show my personality I couldn't express in real time and to find people with similiar things. 
+Any creative would eaisly recoinze being possesed by a spirit and want to channel.
+It's a life long
+
+Medeival often quote this iea as being possessed by a fae of inspiration, a muse. 
+
+Also why I started this blog is to show my personality I couldn't express in real time and to find people with similiar things. (And as a writing place to show my relatives lol)
 
 
  But if Fujmoto's Look Back says anything.
