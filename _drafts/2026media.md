@@ -419,7 +419,7 @@ This isn't a goodbye but see you again.
 
 # Lofty Goals
 I did not finish any games I told myself to play at the start of year LOL. Maybe next year, if I feel like it. 
-(DOS1, Ace Attorney Investigations 1 + 2, and AITSF2... sorry)
+(DOS1, Ace Attorney Investigations 1 + 2, and AINI, and Dragon Age Origins... sorry.)
 
 I'm not keen to clearing the back log and since I'm playing in my spare time, I don't want to treat gaming as a job. 
 
@@ -455,6 +455,8 @@ I think it's fine to enjoy a hobby at a not professional level. It does more to 
 .
 
 With running and guitar, 
+While I am pretty burnt out on drawing, I still want to create.
+
 Both skill takes away time to consume media (unless you count audiobook while running) so I'm not sure if I can consume much media in the following year.
 
 
