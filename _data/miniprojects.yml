@@ -4,13 +4,8 @@
   language: "Python, Raspberry Pi B"
 
 
-- name: "Decision Tree Classifier on a Wine Data Set"
-  description: "Made a Decision Tree and feed it sample data on a wine data set. "
-  github: "https://github.com/ntru0/DecisionTree_Classifier_WineSet"
-  language: "Python"
 
-
-- name: "Simple Todo App (inactive)"
+- name: "Simple Todo App"
   github: "https://pern-todo-fe.onrender.com/"
-  description: "PERN application to practice full stack developement. Currently defunct until I revive the backend."
+  description: "PERN application to practice full stack developement. Ocassionally defunct."
   language: "PERN & Render"

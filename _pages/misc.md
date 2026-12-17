@@ -5,8 +5,8 @@ author_profile: true
 title: Gallery
 
 gallery:
-  - url: /assets/images/2026te.png
-    image_path: /assets/images/2026te.png
+  - url: /assets/images/sam.jpg
+    image_path: /assets/images/sam.jpg
   - url: /assets/images/26.jpg
     image_path: /assets/images/26.jpg
   - url: /assets/images/2025nohr.jpg
