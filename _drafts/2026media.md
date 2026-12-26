@@ -40,6 +40,7 @@ A popular consesus I've seen is DOS2 is the better game but BG3 is the better RP
 
 God, I want to play DnD in real life so bad. 
 
+
 But the things I experience shaped me , above all, a love letter:
 
 Anyways, notable media that I enjoyed this year:
@@ -460,6 +461,7 @@ While I am pretty burnt out on drawing, I still want to create.
 Both skill takes away time to consume media (unless you count audiobook while running) so I'm not sure if I can consume much media in the following year.
 
 
+Other things to note is this year, I ended up revisting a lot series I had from middle school.
 
 Lastly, I'd like to keep my media opened in case I get inspired by something and go down a rabbit hole.
 
