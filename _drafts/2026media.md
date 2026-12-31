@@ -1,287 +1,207 @@
 ---
 layout: single
 title:  "2026 Favorite Media"
-date:  2026-11-14 00:00:00 -0600
-tags: [games, shows]
+date:  2026-12-31 00:00:00 -0600
+tags: [games, shows, 2026]
 twitter_image: /images/image0(1).jpeg
 ---
 
-As 2026 come to a close, I thought of writing something I'd like to do for a long time: a post of games, books, movies, or show or anything I've enjoyed this year. I am a person of my influence so I'd like to share things I like.
+As 2026 comes to a close, I thought of writing something I'd like to do for a long time: a blog post of games, books, movies, or show or anything I've enjoyed this year. I am a person of my influences so naturally, I'd like to share things I like.
 
-While I won't go into full spoilers this post, I will vaguely allude to parts of a story or the general shape of a plot so if you want to go into something completely blind, I'd advise you to look the other way. 
+While I won't go into full spoilers in anything this post, I will vaguely allude to parts of a story or the general shape of a plot so if you want to go into something completely blind, I'd advise you to look the other way. 
 
 # Preamble
 
-No stranger I like video games. The reason I got into technology was because of video game as most computer science student's background. 
+It's no secret that I like video games. The reason I got into technology was because of video game, as per most computer science student's background. 
 
-Secondary reason why my love for video game stuck as long as it did was, as introvert and extremely awkward kid, online you'd find community that share the same love for the same thing, which perpetuate a cycle of inspiration.
-
-
-I don't really play much first person shooters, as much as single player games. RPGs. 
-Even within those, I like more text-based games, espesially with a mystery flair. If not text based, I like turn based games. It's because I lack the computation to play any games beyound an average Nintendo hardware specs.
+Secondary reason why this interest stuck as long as it did was because as an introvert and extremely awkward kid, I only found people who that share the same love for the same thing online. Despite being worlds apart, they inspire me which perpetuate a cycle of inspiration. 
 
 
-I really enjoyed stories even as a kid so. I also really like being immersed in a different world. Sometimes the characters move me or maye the art and design looks so good, I want to etchem them myself. 
-make me want to pick up my own arsenal of creative endeavors to create something with this new flame of inspiration. 
+I don't really play multiplayer games, I usually stick to as much as single player games.
+Even within the RPG genre, I like more text-based games, espesially with a mystery flair. If not text based, I like turn based games. Because I lack the computation to play any games beyound an average Nintendo hardware specs as a child, my games are usually low compute puzzle games, visual novels, or turn based games.
+My niche is mostly mystery visual advenrure game. It was mostly because of hardware limitations but I really love the constriction and 
 
 
+As a child, I really loved storytelling. I like being immersed in a different world. Sometimes the characters move me or maye the art and design looks so good, I want to etchem them myself. 
+make me want to pick up my own arsenal of creative endeavors to create something with this new flame of inspiration. Fire Emblemw as big on my growth as an artist, forcing me to develope an eye for cgarcater designs.
+Analytical eyes. Like how a characer dress tells us about them thasn jsut the writin
 
-Last year, 
-hot off the heels of BG3, I played and completed
-Divinity ORiginal Sins 2. It was by far my favorite game I played that year.
-
-I want to play Larian
-for a game that's it's still ridiculously fun to play. I thought the c
-
-
-[State of Ink Collection Summer 2025](/assets/images/pens2025swatches.jpeg)
-
-A popular consesus I've seen is DOS2 is the better game but BG3 is the better RPG and 
-
-God, I want to play DnD in real life so bad. 
-
-
-But the things I experience shaped me , above all, a love letter:
+But the things I experience shaped me, so I want to talk about it.
 
 Anyways, notable media that I enjoyed this year:
 
 # Video Games
 
+Last year, hot off the heels of BG3, I played and completed Divinity Original Sins 2. It was by far my favorite game I played that year. 
+
+For a game that's almost a decade old, it's still ridiculously fun to play. I love both BG3 and DOS2 a lot and often revisit them. DOS2 ws the reason I thought of writing up a blog post of favorite games I played that year.
+
+
+![](https://assets.altarofgaming.com/wp-content/uploads/2023/02/divinity-original-sin-ii-game-cover-altar-of-gaming.jpg)
+
+A popular consesus I've seen is DOS2 is the better game but BG3 is the better RPG and that definitely checks out. The combat in DOS2 is so fun. I love how the action economy is split between movement and any skills you use. This is my first time with a classless RPG and tetris-ing which abilities I need for which skill is fun. How you manipulate the environment, manage your gears or set up the battle beforehand, planning before you execute your plan is incredibly fun. 
+
+BG3 was easily my game of the year in 2023-2024 and the feeling of adventure, camaraderie, hype moments, and aura from your own characters and story makes me want to explore TTRPG.
+
+God, I want to play DnD in real life so bad. 
+
 ## Field of Mistria
 
-I've sworn off playing any farming sims after acheiving perfection on Stardew Valley some years ago. Stardew gave me PTSD towards late game. Mistria in comparision was so incredibly easy.
+I've sworn off playing any farming sims after achieving perfection on Stardew Valley some years ago yet I randomly decided to play Mistria about a month after their 1.0 release. Stardew Valley gave me PTSD towards late game. Mistria, in comparision, was incredibly easy.
 
-Really, too easy. It's almost addicting to make progress. 
+Really, too easy. Easy to the point it's addicting to make progress. 
 
-It was really fun to play working towards the Main story and Mines quest.
+It was really fun to work towards the Main story and Mines quest.
+
+
+![](https://upload.wikimedia.org/wikipedia/en/c/c2/Fields_of_Mistria_header.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
+
+It's relatively easy, I guess this game is really aiming for the cozy experience. The pastel color schemes of the game reflects the cozy 90s retro anime vibes they want.
 
 
 
-[State of Ink Collection Summer 2025](/assets/images/pens2025swatches.jpeg)
-
-It's relatively easy, I guess really aiming for the cozy experience. The colors are cute and.
-
-You can tell I was scared from Stardew the way I made it a mission to talk to every villager everyday only to realize friendship decay doesn't exist. 
-
-I had a handful of people to asked at the star festival year 1 to which I realized is at the bottom of the steam acheivement thing, which means most people didn't get it yet.
-
-You don't need the person at the counter to purchase any items, 
-the general store doesn't close on Wednesday.
+You can tell I was scared from Stardew the way I made it a mission to talk to every villager everyday only to realize friendship decay doesn't exist in this game. Nor does the fact the general store closes on Wednesday. Also, the shopkeepers doesn't have to be at their table for you to purchase a good or service.  
+And giving someone their dislike gifts doesn't result in any friendship decrease.
 
 Really, too easy.
 
-I will say ranching or animal skill is painfully slow and my least favorite part of the game. I did everything else except ranching and only after the main story I decided to try for the Tier 5 animal achievement.
-They are drip feeding me experience. 
+I'm kind of annoyed by how non-punishing the game is but I guess the developers really want to emphasize the cozy factor by making everything  low-stake. (Personally, I want to throw hands with March but I can't decrease any friendship with him. That's fine. I <i>guess</i>.)
 
 
+![](/assets/images/media2026/mistria1.JPG)
 
-They really want that 90s anime sailor moon retro look. 
-careless mistakes knock me down heavily, so i always feel that i couldve done better and that bums me out often.
-
-I've reached a lull in my gameplay after the main story.
+I've reached a lull in my gameplay after completing the main story.
 I'll wait until more updates and content, and RNG fixes to pick it up again. 
+
+I will say that ranching or animal skill is painfully slow and my least favorite part of the game. I'm trying to level up my ranching skills, after maxxing every other skill out, and it is painfully drip feeding me small experience. I ended up putting off the game and chalk it up to "Eh, until next major update" to pick it up again.
+
 
 Anyways, a really fun game for the few weeks I've spent obsessing over it. 
 
-I played Harvest Moon and Rune Factory as a child and I must say, somehow the personality and quirks of any new
 
-## Case of Golden Idol
+## Case of the Golden Idol
 
-I'm surprised it took me until this year to play this. I've been a huge fan of the Professor Layton series and other point-and-click puzzle.
+I'm surprised it took me until this year to play this. I've been a huge fan of the Professor Layton series since elementary school and other point-and-click puzzle games.
 
 
-[State of Ink Collection Summer 2025](/assets/images/pens2025swatches.jpeg)
+![](https://cdn1.epicgames.com/spt-assets/3f7230d56ef9476a91727a4f6c7c8823/the-case-of-the-golden-idol-video-yu6s5.jpg?resize=1&w=1280&h=720&quality=medium)
+
+<i>Case of the Golden Idol</i> is a point and click puzzle game where you look at a scenario and try to deduce the cause(s) of death based clues around the picture, what's in someone's inventories, or the words they are speaking. 
 
 I'm actually pretty impressed by how much fun I had playing it. 
 
-The art and music is super interesting and it feels macabre yet cartoonish. I think it complements it well by how ridiculous or grotesquethe nature of killing people over an idol is. (Like How Guernica's abstraction captures the devastation of bombing more so than if an artist reimagine the scene but realistically. It feels more horrifying to see viscera and tears being rendered abstractly. Like you have to use your emotion than your visual senses to depict fear. Makes it uneasy. )
- Super fitting. 
+The art and music is super interesting. The style is cartoonish yet macabre. I think it complements how ridiculous and grotesque the nature of murder is. Super fitting to say the least. 
 
-It scratched my brain the same way LeetCode does but it's way more fun. 
+(Side tangent, but it reminds me how <i>Guernica's</i> abstraction of the 1937 bombing captures the devastation more so than if someone reimagine the scene realistically. It feels more horrifying to see viscera and tears being rendered abstractly than realstically. The complex human form being rendered as shapes to oblivion.)
 
-I think it took me under 10 hours to play the whole game but it's very well worth it. The first five cases are some of the best. 
 
-I recently finished the DLCs and it was really fun.
+I think it took me just under 10 hours to play the whole game but it's very well worth it. The first five cases are some of the best. 
+
+I recently finished both the DLCs and enjoyed it. 
 
 It's been praised by word of mouth a lot so I guess I'm another voice to the chord: please play it.
 
 
 ## Of The Devil
 
-I finished Episode 0 and Episode 1 earlier this year. Episode 3 released recently time I am writing this, I am still at the beginning.
+![](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2739630/1c3d330cc4c56eec1881192ba75e091ee75502fe/header.jpg?t=1798040107)
 
-My niche is mostly mystery visual advenrure game. It's fun to follow a plot where you don't have all the explanation and your brain is constantly trying to gobble new information while forming new insights. Having a question overarching keeps you focused on finding hy.This applies to real life with the idea of goal setting lol.
+I finished the first three episodes earlier this year and loved it. Episode 3 released recently and at the time I am writing this, I am still playing through it. 
 
-keeps you on your toes. 
-
-Not to mention the immaculate vibes.
+It's becoming one of my favorite visual novels in recent years.
 
 
-[State of Ink Collection Summer 2025](/assets/images/pens2025swatches.jpeg)
+I don't like cyberpunk genre but the writing is really good, I'd put aside my reservations to enjoy it. 
+They did a great job depicting the futuristic world as a technological apocalypse and despite all these advancements, there are new social issues that arise.  
 
-The character designs are beautiful
+In this game's setting, humans can replace body parts like an arm or an eye with a robotic equivalent cheekily called 'Mods.' Some may opt to mod themselves to perform better at their job (think construction or policework).
+
+One can imagine what type of problems that may arise withespesially since episode 0's defendant lacks a right arm.
+
+Beyond the writing, the game is very stylish with the poker/card game gambling theme they have going on. The 2D portrait agaisnt the 3D rendered background is really stylish compared to other mystery games I've seen.
+
+The character designs are also beautiful and vibrant.
 
 
-The dialogue is wiitily written and I enjoyed the aesthetic. 
+![](/assets/images/media2026/oftd2.JPG)
 
-My guilty pleasure is when Morgan goes into monologue and wax poetry about the cyberpunk society concrete jungles or the nature of the jury agaisnt insufmountale jury agaisnt her client
+![](/assets/images/media2026/oftd3.JPG)
 
-Half meta. 
 
-I don't like the cyber punk genre but this game is just is just that good.
 
-I enjoyed the humor.
+The dialogues are witily written and I enjoy reading all the extra information they have laying around. 
 
-After finishing episode 2, with the ammount of heart put into it, I felt like it deserves my place for my favorite game I played this year. 
+My guilty pleasure is when Morgan goes into a monologue and wax cynical remarks about the cyberpunk society, her frusturation about the world, or the insurmountable odds against her.
 
+![](/assets/images/media2026/oftd1.JPG)
+
+
+As an aside, it's obvious that all the developers had read or played through other mystery animanga works that I love and the easter eggs are apparent and makes me giddy.
+
+Personally, I love it when author interject their own experiences and influences into their stories. I think it's the most important to imbue your essenses in your work and make it truly yours. 
+
+
+
+After finishing episode 2, with the amount of heart put into it, I felt like <b>it deserves my place for my favorite game I played this year.</b> 
 
 And as it's an Indie game, I'd like for more people to support it if possible. 
 
-For those who crave an Ace Attorney, Danganronpa, Your Turn to Die, type here it is.
+For those who crave a game that is similiar to Ace Attorney, Danganronpa, and Your Turn to Die, type here it is.
 
 
-### Why Dunnit? On pulpy mystery...
+![](/assets/images/media2026/oftd4.JPG)
 
-Not really a ame but rather a tangent on the nature of mystery adventure games. Why am
-
-
-Not too much on the howdunnit and what smartly contraption that makes a room seemingly impossbiled, I'm more interested in the charaters themself. 
-
-
-I love drama and complex characters. contived plot pull to the point of sappy isn't too fun for me. 
-
-Said it before but my niche are. Books, movies, or video games. I'm fond of 
-
-drama
-
-There's always a but I feel like death is resolute. 
-
-On a seperate topic, idk drama and emotion kinda, like someone felt betrayed by a lover would obviously hold resentment. WHy dunnit, 
-
-People read romance for the same. and
-
-A disyfunctional family would meet its inevitable destruction by ripping each other alive.  
-
-A lover would enact their revenge agaisnt those who betrayed them in a fit of deapir and love deserving of hat suffering they;ve undergone.
-
-And marinalized people will protect each in a system that tramples on them in the first place. 
-
-It just makes sense. Plot shouldn't be just, emotions are just as valid as anything, irrational as it is. 
-
-Self sacrificing people feel the need to think of others. And people who are manipulative uses that to their advantage.
-
-Personally, I love it when author interject their own experiences into their stories. I think it's the most important to put your essense in your work first and foremost. 
-
-It has gotten to a point where I believe the best part is understanding the motive of the perpatraitor. 
-
-
-Ryukishi07 and Umineko, my favorite work of all time, has that. I still think it
-Umineko is a work that will forever influence the way I view things. 
-
-And while I cannot apply any needles-thread locked room in real life, I try to find something the heart of people. A lonely person may seek out irrational behaviors and someone who looks downon you would not put hte effort into knowing htem, side form condescending tone.
-
-Empathy, always try to read someone. 
-
-I feel like the emotions that people feel that no one surro.
-
-
-all of it make emotional sense. 
-I feel like lots of work have villains who force you without earning the reader's sympathy.
 
 
 # Literature
 
-
-# Mangas:
-
-I think I read less mangas than I did any other years this time. But the thing I read I'm 
-
-I've actually spent a lot of time this year revisitng old series i liked in middle school. 
-
-For new things.
+I did not read as much as I'd like this year but that's ok! 
 
 
-Nana, I feel like any young girls. It's so charming but also heart breaking. 
+I read less mangas than I did any other years this time. But, the first half of the year was me revisiting a bunch of series I liked a decade ago. I had a lot of fun doing that. Other than that, I read like about a handful of books this year but I don't think any of them are worthy of being mentioned. 
 
-Reread Skip and Loafer which healed me. Also revisited Gekkan Shoujo which is still insanely funny. 
+Quickly listing off some mangas I started reading this year that I like: <i>Make the Exorcist Fall in Love, Love Bullet, Nana.</i>
 
-Exorcist Fall in Love, Tatsui Fujimoto level of symbolism. It's pacing is actually pretty good. Above all, I like a work if their ain vlaue is of empathy and love. 
+I did finally finish the Hunger Game trilogy! Will forever be a classic. I have the two prerequels I will get to one day.
 
-I believe art is the ultimate empathy device, a film may resonate with you, a book might change you, 
+This year was really me revisiting old books or mangas I liked.
 
 
-Love Bullet a bit late on t
-I love it when author eek out and illustrate their interests. Some martial art moves, or type of armor.
+### Nifty Hacks on How to Read More on your Phone
 
-because it's always on the verge of getting axe, and since it got axed once before, please buy and support it if you can!
+I started to load epub files on my phone to read instead of doomscrolling towards the end of this year. I'm actually making more progress doing so than any of my other method.
+
+I think the important thing is to choose any Ereader App that allows vertical scrolling, the same way you browse social media feed. You may heard the tidbit that people intentionally designed the bottomless scrolling to make social media addicting. 
+
+Taking advantage of that, I've been making more progress on my books that way.
 
 
 
-Moreso,
- 
 
-I read like about a handful of books this year but I don't think any of them are worthy of mentioned. 
-
-I did finally finish the Hunger Game trilogy! Will forever be a classic. All its shameless ripoff can never do its impact. I have both preqreuqls but I won't
-
-
-### Doomscrolling.. how to take advanfw
-
-I started to load in epub file on my phone and 
-Any book reader that allows you to vertical scroll. 
-
-Doom scroll, but make it for books. Heard doom scrolling is addiction so, let's take that habit.
-
-I've been making more progress that way.
-
-## Books
-
-I did not read as much as I'd like this year.
-
-Dabled a few nonfiction. I'll continue to read the following year.
-
-I'm a sucker for good
-
-
-Devils and Dark Waters - As this is a mystery book and you emersing yourself into it is part ofthe book, please don't read the next few sentences if you're keen on reading this yourself.
-
-I'm a sucker for 
-
- I've read his other book. While I really love the first half of the book, the set up didn't deliver in the second half but it's a fun read. I think he improved over Evelyn but I prefer the Evelyn book.
-
-
-A foreboding makes it feel.
-Our detective of the book is shackled and heavily constrianed. Most of the investigation is spit between his loyal hired side assistancy who act as his eyes, nose, and ear, and other cast.
-Honestly, the way it's set up is enjoyable. The back drop is from 18th century Batavia 
-
-There's multiple players aboard, with their own secret and reason to
-
-Lots of of mystey, why our detective is chained, what is the origins of 
-What is in the forbidden cargo, is it the work of a devil or human (magic or trick)?
-
-I heard that mystery and yeah, game pieces and game board fits. It's fun to read to see what happens next.
-
-
- Last year, I was quite interested in Shipwrecks and customs of the Seas so I had a handful of nautical stuff to enjoy. The idea of limited resource, mutiny, dissaster, maelstrom and discovery
-The premise sold me though.
-
-# Audiobook
-
-## Eighty Six
+## 86: Eighty Six - Audiobook
 
 One of my favorite anime of all time. 
-One of the series I frequently revisit on account of how moody the anime is. I feel like the emotions and problems the anime portrayed is both modern and contemporary. 
+One of the series I frequently revisit on account of how moody the anime is and how relevant the topics is to the modern political climate.
 
-Moody as a solemn museum. 
+Despite having the anime play countless time inthe back ground, I never checked out the light novel source material until this year. 
 
-
-Despite having the anime play countless time inthe back ground, I never checked out the source material until this year. 
-
-And to that, I am so glad I did. It felt like complementary source material to an adaptation I've go over adnd over throgh
-
-Meawhile the Light Novel had it all happen 
+And to that, I am so glad I did. The light novel complimented the anime so well.
 
 I elected to listen to the audiobook instead of reading it myself because I didn't have time to sit down and read. Regardless, I thought the audiobook was incredible. 
+
+### My Own Experience 
+
+Towards the start of this year, I was on my own for the first time. 
+
+There's a kind of peace you'll never experienced if you're always with people and I learn to enjoy the solitude 
+
+There's a lull but I enjoy my downtime, washing the dishes, chores, cooking with the audiobook. Makes me feel like there's a world far away.
+
+Warm light on the snow on my way home. Referring to calender when I should buy and cook something.
+
+The anime OST by the great Hiroyuki Sawano plays in the ackground oftnen.
+
+
 
 ### What is Eighty-Six 86 About?
 
@@ -289,180 +209,71 @@ Eighty Six is essentially,
  AI an manless drone. but In a pristine walled.
  But these aren't manless drones, they are the minorities ostracized by the Alba majority. 
 
+
+ the conflict is more of human drama.
+
 Within this constriant
+
+Our protagonist girl is of the Alba race, the majority in the nation of San Magnolias and . 
+
 
 Like, how would you, a opressor group, could ever stand to . It's almot sickly naive to even try. But regardless, our protagonist sticks her neck out for them time and time again. I think there's a lot of but as this is 
 
 
-Not ot mention the direction. 
-I pride myself on com
-
-I really admire her.
-
-
-
-
 
 Normally, I'm not too familiar with the mecha genre, and the handful I did watched I hand waved them off as props to make the action scene for 
+but I thin
 
 
-I'm a stickler for technology, is it not impressive that there's
+My first few draft of this section, I actulal cut this section in like half because I feel like a lot of the details I mentioned are necessary. Maybe I'll make a seperate post just for the insane ammount of details going on this series.
 
-And the dicthomy between cheap pencil and funtain pen?
+Because this post , and reframing myself for writitng a lot about this series, I'm going to put any
 
-And despite the 
-and the fact the 86s 
-
-
-
-
-You can feel 
-oppresive sky and dreary atmosphere,
-and despite that, there's pocket of peace with your
-
-
-apolocalyptic
+However, I'd like to talk a bit about the cover of the light novel.
 
 
 
-there's so many parallel (Executive Order, opposite to name a few) it hurts.
-
-
-contemporary and relevant. 
-
-
-
-I feel like the source material is  amasterpiece but the anime.
-
-For example, after Ep 3 in the anime and, Lena went through the anie I felt like that that is more sustanialdrama, someone weighting their privilege, I don't know how to say it but it's inspiriig as someone 
-padded it out
-
-
-In the scecond part of the story, we see the remainign Spearhead Squadron struggling to adapt to modern life. 
-
-I'm a civilian and to that I will never know what is it like to live in the fornt end I'm still trying to understnad 
-
-
-I think I relate ot their president dad in a sense I'm more of an idealist than a ratioalist b
-
-I think I prioritize the moodiness of 
-
-I may not get a story but if it's moody and evoke some sort of feelings from me, I'll remember it. 
-
-
-Anyways, the first quarter of this year, I was on my own fo the first time. 
-
-
-
-There's a lull but I enjoy my downtime, washing the dishes, chores, cooking with the audiobook. Makes me feel like there's a world far away.
-
-Warm light on the snow on my way home. Referring to calender when is trash day.
-
-The OST from Sawano himself plays 
-
-
-But also acopcolypitc that the current state of the world isn't too far off.
-
-Fiction, pain is hard but real pain is just sad.
-
-I watched this anime, 
-
-The details 
-Accurate Military Symols
-
-The director looves
-
-Sometimes a shot with a polished
-
-
-
-This addds to the disconnect.
-Also the spider mecha thing is cool. I wish I knew more about weapons but nope. I'm willing to see which nerd who's willing to geek out about it via essay o video though.
-
-
-Oh and the soviet era inspired graphics as detail bonus
-
-
-Shin's voice actor rest in peace. 
-
-
-The one thing modern is that so much symbolism is planned in everything, 
 
 THe first cover right:
+![](https://static.wikia.nocookie.net/86-eighty-six/images/b/b6/Light_Novel_Volume_1_Cover.jpg/revision/latest?cb=20181125200845)
 
 Shin is reaching as if, inable to 
 Lena reaches out to him
 Also, not
 
-Symbolism. Yin and Yang was originally a.
-In peace, know war, in war, know peace.
-Like you can 
+Anyways,
 
-Right hand symbolizes war as it ismainly the dominant hand
+Probably the more interesting human drama I've read in recent year and the most relevant story I've seen.
 
-Also not to mention
-
-Lastly, I'd like to note t
-
-I think this one
-
-But true,
-
-
-A future right, Despite the disparity, love exist. And fight for a better future. 
-
-
-# Impermiance
-
-
-Nothing last ever,
-rituals, stories are written to keep someone alive beyond their physical passing. Art is a way to keep history going. 
-
-
-This isn't a goodbye but see you again.
-
+This series is somethign I always think about every now and then and it was great to finally experience it through the light novels.
 
 # Lofty Goals
+
 I did not finish any games I told myself to play at the start of year LOL. Maybe next year, if I feel like it. 
 (DOS1, Ace Attorney Investigations 1 + 2, AINI, and Dragon Age Origins... sorry.)
 
-I'm not keen to clearing the back log and since I play games in my spare time, I don't want to treat gaming as a job. 
+I'm not keen to clearing any gaming back log and since I play games in my spare time. I don't want to treat gaming as a job. 
 
-I'd rather pick game on my own whims or based on what topic inspired me.  
-
-Got a bunch of sequels, prequels books and games to do. 
-
-More imortantly, m
+I'd rather pick up things on my own whims or based on what topic inspired me.
 
 
-My main non-technical goal is to try to run longer and faster. Newbie runner started. And get stronger.
+More importantly, my main non-technical goal is to try to run longer and faster and get stronger. 
 
-
-While I am pretty burnt out on drawing, I still want to create.
-
-Running takes away time to consume media (unless you count audiobook while running) so I'm not sure if I can consume much media in the following year.
+Running takes away time to consume media (unless you count audiobooks) so I'm not sure what to expect on stuff I've consumed.
 
 I'd like to keep my media opened in case I get inspired by something and go down a rabbit hole.
 
 
- I have a character that I'm still simmering ideas in. It's fun to do what I did in middle school, making original characters and applying things you. 
-
 # End Note
 
-I don't hide the fact I am a patchwork of my interests. The things I like shaped me a lot. I meet people who likes the same thing and in turn, they shape me. I'd like to think I've shaped others as well.
+I don't hide the fact I am a patchwork of my interests. The things I like shaped me a lot. I meet people who likes the same thing and in turn, they shape me. I'd like to think I've shaped others as well. 
 
 As an introvert, I'm not the best at socializing but that doesn't mean I don't feel intense emotions or desire to connect with people. In fact, I draw/sing/make music/write because I feel a lot of things I can't put into words.  
 
-Any creative would eaisly recoinze being possesed by a spirit and want to channel.
-It's a life long
 
-Medeival often quote this iea as being possessed by a fae of inspiration, a muse. 
-
-Also why I started this blog is to show my personality I couldn't express in real time and to find people with similiar things. (And as a writing place to show my relatives lol)
+Also why I started this blog is to show my personality I couldn't express in real time and to find people with similiar things. (And as a writing place to show my relatives lol.)
 
 
- But if Fujmoto's Look Back says anything.
- Art inspire
- A cycle of 
+ But if Fujmoto's Look Back says anythings about why someone create, art and artist is a cycle of inspiration. You'll inspire others, and others will inspire you, resulting in an infinite loop of creativity.
 
 So keep creating and consuming art.
